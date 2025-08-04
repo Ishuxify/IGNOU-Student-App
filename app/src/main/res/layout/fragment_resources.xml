@@ -1,0 +1,73 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:id="@+id/academicBox"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rounded_box"
+    android:orientation="vertical"
+    android:padding="15dp"
+    app:layout_constraintTop_toBottomOf="@id/academicHeading"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:layout_margin="10dp"
+    >
+
+    <!-- Course Name -->
+    <TextView
+        android:id="@+id/courseLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student ID:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"/>
+
+    <TextView
+        android:id="@+id/idValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" Download link of student id"
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- College Name -->
+    <TextView
+        android:id="@+id/collegeLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grade-Card:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"/>
+
+    <TextView
+        android:id="@+id/gradeCardValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="link of grade card"
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Year of Study -->
+    <TextView
+        android:id="@+id/yearLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Study Material:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"/>
+
+    <TextView
+        android:id="@+id/yearValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Link of study material."
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:layout_marginBottom="10dp"/>
+</LinearLayout>

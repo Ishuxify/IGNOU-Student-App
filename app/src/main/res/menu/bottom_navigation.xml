@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottom_navigation"
+    >
+
+    <item android:title="Home"
+        android:id="@+id/home"
+        android:icon="@drawable/baseline_home_24"/>
+
+    <item android:title="Notice"
+        android:id="@+id/notice"
+        android:icon="@drawable/ignou"/>
+
+    <item android:title="Service"
+        android:id="@+id/service"
+        android:icon="@drawable/service"/>
+
+    <item android:title="About"
+        android:id="@+id/about"
+        android:icon="@drawable/baseline_account_circle_24"/>
+
+
+</menu>
